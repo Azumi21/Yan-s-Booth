@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Yan\'s Booth</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_templates">Template</string>
+    <string name="nav_queue">Antrean</string>
+    <string name="nav_admin">Admin</string>
+    <string name="action_start_session">Mulai Sesi</string>
+    <string name="action_retake">Ulangi</string>
+    <string name="action_save_export">Simpan &amp; Upload</string>
+    <string name="action_print">Cetak</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_upload_template">Upload PNG</string>
+    <string name="camera_permission_title">Izin Kamera Diperlukan</string>
+    <string name="camera_permission_desc">Aktifkan akses kamera untuk menampilkan live preview dan memotret sesi photobooth.</string>
+    <string name="grant_permission">Izinkan Kamera</string>
+    <string name="kiosk_exit_hint">Masukkan PIN Admin untuk keluar dari Mode Kiosk</string>
+    <string name="drive_oauth_not_configured">Pastikan SHA-1 &amp; Drive API sudah terdaftar di Google Cloud Console.</string>
+</resources>

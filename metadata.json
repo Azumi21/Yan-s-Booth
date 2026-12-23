@@ -1,0 +1,6 @@
+{
+  "name": "Yan's Booth",
+  "description": "Aplikasi Photobooth native dengan editor template PNG, kamera CameraX, compositing resolusi tinggi, sinkronisasi Google Drive otomatis dengan QR code, dan mode kiosk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
